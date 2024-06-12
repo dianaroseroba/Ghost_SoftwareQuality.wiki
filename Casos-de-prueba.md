@@ -1,2 +1,4 @@
-Casos de prueba de plataforma Ghost, versión 5.2.7:
+Casos de prueba contiene una serie de pruebas realizadas para evaluar diversas funcionalidades de una aplicación, centradas en la inserción, edición y gestión de contenido en publicaciones. Incluye pruebas como la inserción de imágenes y emojis, la programación de publicaciones, la edición de acceso a posts, y la personalización de elementos visuales como el logo y el esquema de color. Cada prueba detalla el comportamiento esperado frente al comportamiento actual, los pasos para reproducir el error, y evidencia del mismo, realizadas en un sistema operativo Windows 11 con el navegador Chrome. Este documento sirve como una herramienta fundamental para identificar y corregir fallos en la aplicación.
+
+
 [Casos de prueba.pdf](https://github.com/user-attachments/files/15808821/Casos.de.prueba.pdf)
